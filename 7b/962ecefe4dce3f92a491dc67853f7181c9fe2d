@@ -1,0 +1,29 @@
+skills/drupaltools-best-practices/SKILL.md
+  s_94e61feeaef839::t_36260a4cadfd9e 9,16
+skills/drupaltools-issue-generate/SKILL.md
+  s_94e61feeaef839::t_8598e44a9016bd 99
+skills/drupaltools-maintenance-contract/SKILL.md
+  s_94e61feeaef839::t_c66e41b5687c6e 74
+skills/drupaltools-migration-plan/SKILL.md
+  s_94e61feeaef839::t_7c08c3d898b034 24
+skills/drupaltools-onboarding/SKILL.md
+  s_94e61feeaef839::t_d8189ee02f1a91 35,42
+skills/drupaltools-optimize/SKILL.md
+  s_94e61feeaef839::t_29bba70236299b 63,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7b962ecefe4dce3f92a491dc67853f7181c9fe2d",
+  "prompts": {},
+  "sessions": {
+    "s_94e61feeaef839": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8c06a2bcffePMc4sn7T7fK92E",
+        "model": "muse-ember-1.1-free"
+      },
+      "human_author": "Theodoros Ploumis <me@theodorosploumis.com>"
+    }
+  }
+}
