@@ -32,14 +32,14 @@ Core Drupal concepts and tools:
 
 - [ ] **Drupal.org navigation** - Understand project versions, issue queues, and contribution workflow
 - [ ] **Drush** - Drupal's command-line tool for administration and development
-- [ ] **Drupal installation** - Can install Drupal 9.x+ using modern tools (recommend [DDEV](https://ddev.readthedocs.io) from [drupaltools.com](https://drupaltools.com))
+- [ ] **Drupal installation** - Can install Drupal 10.x+ using modern tools (recommend [DDEV](https://ddev.readthedocs.io) from [drupaltools.com](https://drupaltools.com))
 - [ ] **Admin UI** - Enable/disable modules, configure settings through the web interface
 
 ## Phase 3: Local Development Environment
 
 Complete your machine setup:
 
-- [ ] **Developer tools** - Install all required software following the [Drupal Developer Setup](developer-setup.md) checklist
+- [ ] **Developer tools** - Install all required software following the [Drupal Developer Setup](../drupaltools-developer-setup/SKILL.md) checklist
 - [ ] **Local server** - Working local environment (Apache/Nginx, PHP, MySQL/PostgreSQL)
 - [ ] **Debugging tools** - Xdebug, IDE configuration for breakpoints
 
@@ -58,7 +58,6 @@ Join the Drupal ecosystem:
 ### Getting Started
 - [How to Become a Drupal Developer - Drupalize.me, 2021](https://drupalize.me/blog/how-become-drupal-developer)
 - [Drupal.org - Overview of Drupal](https://www.drupal.org/docs/understanding-drupal/overview-of-drupal)
-- [Drupal Lessons](lessons.md) - Structured learning path
 
 ### Recommended Next Steps
 

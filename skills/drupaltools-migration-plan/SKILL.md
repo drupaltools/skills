@@ -21,7 +21,7 @@ When assisting with Drupal migrations, this skill provides:
 
 Activate this skill when the user asks about:
 
-- Planning a migration from Drupal 7.x/6.x to Drupal 9+/10+
+- Planning a migration from Drupal 7.x/6.x to Drupal 10+
 - Creating migration documentation for stakeholders
 - Designing ETL strategies for content migration
 - Preparing testing procedures for migrated content

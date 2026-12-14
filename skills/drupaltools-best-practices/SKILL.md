@@ -6,14 +6,14 @@ description: Audit code or a folder against Drupal best practices. Use this skil
 # Drupal Best Practices Auditor
 
 Source: https://raw.githubusercontent.com/theodorosploumis/drupal-best-practices/refs/heads/master/README.md
-Covers Drupal 8.x and above.
+Covers Drupal 10.x and above.
 
 ## Step 1 — Detect context
 
 Before auditing, identify:
 
 1. **No input provided** — ask the user to paste code, a file path, or a folder structure.
-2. **Drupal version** — if unknown, assume 9.x/10.x and flag if advice may differ.
+2. **Drupal version** — if unknown, assume 10.x or later and flag if advice may differ.
 3. **What was given** — detect the type(s) from the table below and audit only the applicable categories.
 4. **Minified or generated files** — warn that results may be incomplete; ask for source.
 

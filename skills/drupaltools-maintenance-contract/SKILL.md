@@ -71,7 +71,7 @@ Monthly hours needed based on project complexity:
 
 | Project Type | Monthly Hours |
 |--------------|---------------|
-| Simple D8+ site, few modules | ~1 hour |
+| Simple D10+ site, few modules | ~1 hour |
 | Multisite (5 simple sites) | ~3 hours |
 | Complex site, many modules/integrations | 6-10 hours |
 | Simple Commerce site | ~6 hours |

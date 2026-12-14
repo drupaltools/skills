@@ -60,11 +60,11 @@ Always add `declare(strict_types=1)` if absent.
 
 | Available from | Optimization |
 |---------------|-------------|
-| Drupal 10.0 | Symfony 6 compatibility; verify no removed D9 APIs are used |
+| Drupal 10.0 | Symfony 6 compatibility; verify no APIs removed in Drupal 10.0 are used |
 | Drupal 10.2 | Single-file component (SDC) support |
 | Drupal 11.0 | `#[Hook]` attributes stable (`\Drupal\Core\Hook\Attribute\Hook`); jQuery UI removed; CKEditor 5 only |
 
-Do not suggest `#[Hook]` attributes for projects on Drupal 9.x or 10.x — they were experimental and not stable before D11.
+Do not suggest `#[Hook]` attributes for projects on Drupal 10.x or earlier — they were experimental and not stable before D11.
 
 ### Always apply (version-independent)
 

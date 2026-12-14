@@ -96,7 +96,7 @@ Description:
 - No screenshots or images
 - No filler language or hedging
 - Short paragraphs over bullet lists where possible
-- Drupal 9/10/11 compatibility note only when the issue spans versions
+- Drupal 10/11 compatibility note only when the issue spans versions
 
 ## Common anti-patterns to avoid
 
