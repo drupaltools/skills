@@ -52,6 +52,7 @@ git clone https://github.com/drupaltools/skills.git ~/.agents/skills/drupaltools
 | `drupaltools-phpstan` | Run PHPStan static analysis and fix the reported errors |
 | `drupaltools-phpunit` | Run the custom PHPUnit suite and fix the reported failures |
 | `drupaltools-postmortem` | Generate post-mortem reports for Drupal projects |
+| `drupaltools-rector` | Run Rector with Drupal rules to fix deprecated Drupal 10+ code and review the diff |
 | `drupaltools-site-audit` | Generate Drupal site audit reports for RFPs and proposals |
 | `drupaltools-site-clone` | Clone a Drupal project as a clean starter template |
 | `drupaltools-tip-generator` | Show or generate a random Drupal tip |
