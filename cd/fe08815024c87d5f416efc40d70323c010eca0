@@ -1,0 +1,16 @@
+README.md
+  h_18931ba0e9066f 55
+skills/drupaltools-rector/SKILL.md
+  h_18931ba0e9066f 1-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cdfe08815024c87d5f416efc40d70323c010eca0",
+  "prompts": {},
+  "humans": {
+    "h_18931ba0e9066f": {
+      "author": "Theodoros Ploumis <me@theodorosploumis.com>"
+    }
+  }
+}
